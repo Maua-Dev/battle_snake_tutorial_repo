@@ -29,6 +29,7 @@ public class Handler implements RequestHandler<APIGatewayProxyRequestEvent, APIG
                     responseBody = handleInfo();
                     break;
                 case "/start":
+                    // anaconda
                     // Lógica para o início do jogo
                     handleStart(request, context);
                     break;
